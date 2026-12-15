@@ -6,12 +6,6 @@ Interactive, self-contained web app that models epigenetic tuning on the **viola
 ## 🏆 Won 1st Place TurbioHacks Hackathon 2025
 **[View on DevPost](https://devpost.com/software/vioflux)**
 
----
-
-### 🔗 Original Repository that we worked in:
-This project is a fork of [VioFlux](https://github.com/aalxi/VioFlux)
-
-
 ## Demo & Project Links
 
 
@@ -174,6 +168,10 @@ The simulation implements:
 - Taha Zuberi
 - Alexei Manuel
 
+---
+
+### 🔗 Original Repository that we worked in:
+This project is a fork of [VioFlux](https://github.com/aalxi/VioFlux)
 
 ## License
 
