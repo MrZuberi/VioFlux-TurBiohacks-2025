@@ -11,7 +11,7 @@ Interactive, self-contained web app that models epigenetic tuning on the **viola
 
 ### Demo Video
 
-[![VioFlux Demo](https://img.youtube.com/vi/aeIjKiZMbDw/0.jpg)](https://www.youtube.com/watch?v=aeIjKiZMbDw)
+[![VioFlux Demo](https://img.youtube.com/vi/aeIjKiZMbDw/maxresdefault.jpg)](https://www.youtube.com/watch?v=aeIjKiZMbDw)
 
 *Click the thumbnail above to watch the full VioFlux demonstration*
 
